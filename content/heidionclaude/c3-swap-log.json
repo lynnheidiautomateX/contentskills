@@ -119,5 +119,16 @@
    "jan20": "f968be1c-4ef8-4d22-b6e5-3b750475da78",
    "feb03": "366e08c4-0caa-46b9-a79a-e249cccb58aa"
   }
+ },
+ "skool_scheduled": {
+  "date": "2026-12-30",
+  "email_members": false,
+  "posts": {
+   "2027-01-05 09:00": "f968be1c-4ef8-4d22-b6e5-3b750475da78 Which AI do you open first?",
+   "2027-01-12 09:00": "17a4e191-f146-4b4e-84e8-d09560b2ed1c Copy this: your 1-page Claude setup",
+   "2027-01-14 09:00": "8a64a6a2-678f-43c0-b1fb-a9926ed7575f Which reply do you type over and over?",
+   "2027-01-19 09:00": "70952b05-31aa-4fca-bb1d-6dcd1ae67c46 1 idea. 9 hooks. Try it.",
+   "2027-01-26 09:00": "366e08c4-0caa-46b9-a79a-e249cccb58aa Turn messy meeting notes into 3 clear lists"
+  }
  }
 }
