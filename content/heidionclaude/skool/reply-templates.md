@@ -22,8 +22,6 @@ Make it yours: paste it into Claude with "Rewrite this in my voice. Here's how I
 
 Save it as a text shortcut or a file in your Claude Project. Tomorrow: templates for the other 4.
 
-Reply SAVED when it's in.
-
 ### Day 2: The other 4 reply templates
 
 Yesterday was the price question reply. Here are the other 4, ready to copy.
@@ -71,8 +69,6 @@ Skip this: A bare "Just checking in!" Send it 3 to 5 days after, and stop after 
 Make it yours: paste it into Claude with "Rewrite this in my voice. Here's how I write: [paste an example]. Keep it under 60 words."
 
 Save it as a text shortcut or a file in your Claude Project. Tomorrow: templates for the other 4.
-
-Reply SAVED when it's in.
 
 ### Day 2: The other 4 reply templates
 
@@ -122,8 +118,6 @@ Make it yours: paste it into Claude with "Rewrite this in my voice. Here's how I
 
 Save it as a text shortcut or a file in your Claude Project. Tomorrow: templates for the other 4.
 
-Reply SAVED when it's in.
-
 ### Day 2: The other 4 reply templates
 
 Yesterday was the complaint reply. Here are the other 4, ready to copy.
@@ -172,8 +166,6 @@ Make it yours: paste it into Claude with "Rewrite this in my voice. Here's how I
 
 Save it as a text shortcut or a file in your Claude Project. Tomorrow: templates for the other 4.
 
-Reply SAVED when it's in.
-
 ### Day 2: The other 4 reply templates
 
 Yesterday was the reschedule reply. Here are the other 4, ready to copy.
@@ -221,8 +213,6 @@ Skip this: Resending the same link every week. If you do, it belongs in your wel
 Make it yours: paste it into Claude with "Rewrite this in my voice. Here's how I write: [paste an example]. Keep it under 60 words."
 
 Save it as a text shortcut or a file in your Claude Project. Tomorrow: templates for the other 4.
-
-Reply SAVED when it's in.
 
 ### Day 2: The other 4 reply templates
 

@@ -44,9 +44,7 @@ Skip this: {w['skip']}
 
 {VOICE}
 
-Save it as a text shortcut or a file in your Claude Project. Tomorrow: templates for the other 4.
-
-Reply SAVED when it's in."""
+Save it as a text shortcut or a file in your Claude Project. Tomorrow: templates for the other 4."""
     return title, body
 
 def others_post(w):
