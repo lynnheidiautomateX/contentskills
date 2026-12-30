@@ -73,5 +73,31 @@
    "instagram": "8710755"
   }
  },
- "media": "carousel-c3-media.json"
+ "media": "carousel-c3-media.json",
+ "jan15_jan25": {
+  "swapped_on": "2026-12-30",
+  "2027-01-15 #13": {
+   "what": "Existing image kept as slide 1, Customer Reply Bingo added as slide 2",
+   "ids": {
+    "facebook": "7613724",
+    "tiktok": "7613729",
+    "instagram": "8710733"
+   },
+   "slide2": "https://database.blotato.io/storage/v1/object/public/public_media/d3d54f28-8559-4e4d-9a1d-a2fcdccd9a84/73ba4bcb-d1e5-40bd-a966-ae4e8a6e92c5.jpeg"
+  },
+  "2027-01-25 #15": {
+   "what": "4-slide carousel: 1 to 9 cover, one idea split into 3 angles, prompt as a chat, week calendar + community",
+   "ids": {
+    "facebook": "7614534",
+    "tiktok": "7614546",
+    "instagram": "8710741"
+   },
+   "slides": [
+    "https://database.blotato.io/storage/v1/object/public/public_media/d3d54f28-8559-4e4d-9a1d-a2fcdccd9a84/799944ce-8db1-459a-991f-81ab2938f6b7.jpeg",
+    "https://database.blotato.io/storage/v1/object/public/public_media/d3d54f28-8559-4e4d-9a1d-a2fcdccd9a84/4b9b029c-7fe4-4f1b-ad76-7c17192b4c6e.jpeg",
+    "https://database.blotato.io/storage/v1/object/public/public_media/d3d54f28-8559-4e4d-9a1d-a2fcdccd9a84/7523c962-ca5c-41a7-b8cb-ba0d6e178487.jpeg",
+    "https://database.blotato.io/storage/v1/object/public/public_media/d3d54f28-8559-4e4d-9a1d-a2fcdccd9a84/c849815a-5475-4941-b07f-0ee40080e944.jpeg"
+   ]
+  }
+ }
 }
