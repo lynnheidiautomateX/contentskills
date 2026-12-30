@@ -1,0 +1,77 @@
+{
+ "swapped_on": "2026-12-30",
+ "what": "3-slide carousels (strategy C) on the 14 remaining posts. Tip posts end on the free community, #21 and #26 end on the 1:1 working session. Last slides have no arrow. Verified live in Blotato after the swap.",
+ "posts": {
+  "2027-01-04 #14": {
+   "facebook": "7613649",
+   "tiktok": "7613667",
+   "instagram": "8710720"
+  },
+  "2027-01-06 #22": {
+   "facebook": "7613670",
+   "tiktok": "7613675",
+   "instagram": "8710724"
+  },
+  "2027-01-08 #6": {
+   "facebook": "7613676",
+   "tiktok": "7613698",
+   "instagram": "8710726"
+  },
+  "2027-01-11 #26": {
+   "facebook": "7613706",
+   "tiktok": "7613710",
+   "instagram": "8710728"
+  },
+  "2027-01-13 #16": {
+   "facebook": "7613712",
+   "tiktok": "7613721",
+   "instagram": "8710731"
+  },
+  "2027-01-18 #18": {
+   "facebook": "7614479",
+   "tiktok": "7614487",
+   "instagram": "8710734"
+  },
+  "2027-01-20 #21": {
+   "facebook": "7614491",
+   "tiktok": "7614503",
+   "instagram": "8710738"
+  },
+  "2027-01-22 #25": {
+   "facebook": "7614504",
+   "tiktok": "7614520",
+   "instagram": "8710739"
+  },
+  "2027-01-29 #12": {
+   "facebook": "7614562",
+   "tiktok": "7614574",
+   "instagram": "8710747"
+  },
+  "2027-02-01 #28": {
+   "facebook": "7614584",
+   "tiktok": "7614594",
+   "instagram": "8710749"
+  },
+  "2027-02-03 #23": {
+   "facebook": "7614597",
+   "tiktok": "7614604",
+   "instagram": "8710751"
+  },
+  "2027-02-05 #24": {
+   "facebook": "7614606",
+   "tiktok": "7614617",
+   "instagram": "8710753"
+  },
+  "2027-02-08 #27": {
+   "facebook": "7614623",
+   "tiktok": "7614632",
+   "instagram": "8710754"
+  },
+  "2027-02-10 #30": {
+   "facebook": "7614635",
+   "tiktok": "7614641",
+   "instagram": "8710755"
+  }
+ },
+ "media": "carousel-c3-media.json"
+}
