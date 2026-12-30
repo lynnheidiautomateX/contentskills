@@ -99,5 +99,14 @@
     "https://database.blotato.io/storage/v1/object/public/public_media/d3d54f28-8559-4e4d-9a1d-a2fcdccd9a84/c849815a-5475-4941-b07f-0ee40080e944.jpeg"
    ]
   }
+ },
+ "jan22_fix": {
+  "date": "2026-12-30",
+  "what": "Slide 1 'Start in 1.', slide 2 'Save anything you need / Pick the 1 AI you use most / Start there every time', caption no longer says close them all",
+  "ids": {
+   "facebook": "7614504",
+   "tiktok": "7614520",
+   "instagram": "8710739"
+  }
  }
 }
