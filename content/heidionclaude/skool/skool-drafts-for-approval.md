@@ -3,11 +3,14 @@
 5 DRAFTS in Heidi On Claude, General discussion. Not scheduled, not published, no member emails.
 
 ## 1. Wed Jan 13, 9:00 AM
-Image: customer reply bingo. Poll (5): Thanks so much for reaching out! / Per my last email... / Sorry for the delay! / Following up on this / Here's the link again
+Image: customer reply bingo. Poll (5): Answering "how much does it cost?" / Following up when they go quiet / Delays, refunds and complaints / Booking and rescheduling / Resending links and info
 **Which reply do you type over and over?**
-Vote for the one you type most.
-Then stop retyping it. Paste this into Claude:
+Which kind of reply eats most of your time? Vote below. I'll write a ready-to-copy template for the winning one.
+
+Until then, stop retyping. Paste this into Claude:
+
 "Here's a message from a customer: [paste]. Here's how I usually respond: [paste an example]. Draft a reply in my voice, warm and clear, and flag anything I should check before sending."
+
 Read it before you send. Claude drafts, you decide.
 
 ## 2. Wed Jan 20, 9:00 AM
