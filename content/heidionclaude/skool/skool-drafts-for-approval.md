@@ -14,10 +14,14 @@ Until then, stop retyping. Paste this into Claude:
 Read it before you send. Claude drafts, you decide.
 
 ## 2. Wed Jan 20, 9:00 AM
-Image: 3 steps, 10 minutes (new). Poll: 1 / 2 to 3 / 4 to 6 / 7 or more / I'm scared to count
-**How many AI tabs do you have open right now?**
-Count them, then vote.
-More than 3? Close them all. Keep the 1 you use most, and give it 1 real task this week.
+Image: 3 steps, 10 minutes (new). Poll: Claude / ChatGPT / Gemini or Copilot / A different one every time / I don't use any yet
+**Which AI do you open first?**
+Vote below.
+
+Then close every other AI tab. Keep the one you voted for, and give it 1 real task this week.
+
+A different one every time? Pick one today and stick with it for a week.
+Don't use any yet? Start with Claude's free plan and ask it to draft one email you've been putting off.
 
 ## 3. Sat Jan 23, 9:00 AM
 Image: watch 1 idea split.
