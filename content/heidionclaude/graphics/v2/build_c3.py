@@ -49,7 +49,7 @@ H = {  # slide 2 per post: (theme, kicker, title, body)
  21: ("rose", "What they have", "Not code. <em>Deep business knowledge.</em>",
       card("My clients: a business coach, an online seller, a clinical researcher, a boutique studio owner, an independent consultant.", 42) +
       '<div class="s" style="font-size:60px;color:#54295A;margin-top:30px">Claude organizes <em>what you already know.</em></div>'),
- 25: ("rose", "This week's assignment", "3 steps. <em>10 minutes.</em>", steps(["Count your open AI tabs", "Close all of them", "Reopen only the one you use"])),
+ 25: ("rose", "This week's assignment", "3 steps. <em>1 starting point.</em>", steps(["Save anything you need", "Pick the 1 AI you use most", "Start there every time"])),
  12: ("plum", "The real reason", "Learn this for <em>the 5 hours,</em> not the tool.",
       card("One founder I worked with got roughly 6 hours a week back once her follow-ups ran on their own.", 42) +
       '<div style="font:500 40px/1.4 Lexend;color:#FBF8F2;margin-top:30px">Rest. Sell. Create. Be home for dinner. You pick.</div>'),
