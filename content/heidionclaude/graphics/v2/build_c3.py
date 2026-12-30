@@ -53,7 +53,7 @@ H = {  # slide 2 per post: (theme, kicker, title, body)
  12: ("plum", "The real reason", "Learn this for <em>the 5 hours,</em> not the tool.",
       card("One founder I worked with got roughly 6 hours a week back once her follow-ups ran on their own.", 42) +
       '<div style="font:500 40px/1.4 Lexend;color:#FBF8F2;margin-top:30px">Rest. Sell. Create. Be home for dinner. You pick.</div>'),
- 28: ("deep", "The 4 parts", "Your 1-page <em>Claude setup.</em>", steps(["Your business note", "Your 3 most-used prompts", "2 examples of your voice", "A “never do” list"])),
+ 28: ("deep", "The 4 parts", "Your 1-page <em>Claude setup.</em>", steps(["Your business note", "Your 3 most-used prompts", "3 words for your voice", "A “never do” list"])),
  23: ("paper", "The experiment", "Run it <em>this week.</em>", steps(["Pick 1 task", "Try it with Claude", "Notice what happens"])),
  24: ("plum", "The prompt", "Paste your notes. <em>Send this.</em>", prompt("Here are my notes: [paste]. Give me 3 lists: decisions made, action items with owners, open questions.", 32) +
       '<div style="font:500 36px/1.4 Lexend;color:#EFDEE2;margin-top:36px">Leave out client details you wouldn\'t share. Check your privacy settings first.</div>'),

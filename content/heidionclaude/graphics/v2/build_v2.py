@@ -225,7 +225,7 @@ S[27] = g("berry", "Reframe", """
 S[28] = g("deep", "Subtract", """
 <div class="abs card" style="left:180px;right:180px;top:170px;height:600px;padding:50px;border-radius:10px;transform:rotate(2deg)">
  <div style="display:flex;justify-content:space-between;font:600 32px Lexend;color:#8C6A2A"><span>MY CLAUDE SETUP</span><span>1 / 1</span></div>
- """ + "".join(f'<div style="font:600 42px Lexend;color:#54295A;margin-top:34px"><span class="s" style="color:#A0466F;font-size:56px">{i}</span>&nbsp; {t}</div>' for i,t in enumerate(("Business note","3 prompts","Voice samples","Never-do list"),1)) + """</div>
+ """ + "".join(f'<div style="font:600 42px Lexend;color:#54295A;margin-top:34px"><span class="s" style="color:#A0466F;font-size:56px">{i}</span>&nbsp; {t}</div>' for i,t in enumerate(("Business note","3 prompts","Voice words","Never-do list"),1)) + """</div>
 """ + head("Longer than a page? <em>You're adding.</em>", bottom=190, size=100), "Build yours ↓")
 
 # 29 cheating
