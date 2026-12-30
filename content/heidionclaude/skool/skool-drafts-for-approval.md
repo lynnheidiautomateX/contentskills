@@ -3,7 +3,7 @@
 5 DRAFTS in Heidi On Claude, General discussion. Not scheduled, not published, no member emails.
 
 ## 1. Wed Jan 13, 9:00 AM
-Image: customer reply bingo. Poll: 8 stock replies.
+Image: customer reply bingo. Poll (5): Thanks so much for reaching out! / Per my last email... / Sorry for the delay! / Following up on this / Here's the link again
 **Which reply do you type over and over?**
 Vote for the one you type most.
 Then stop retyping it. Paste this into Claude:
