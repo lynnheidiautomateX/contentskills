@@ -11,3 +11,11 @@ What changed from v1:
 
 Files: `png/v2-post-NN.png` (NN = post number), `v2-contact-sheet.jpg` (all 27 in post order).
 Rebuild: `python3 -I build_v2.py && node render_v2.mjs`
+
+## Later carousels (not scheduled)
+
+3-slide carousels for the 12 posts whose dates have passed or were given other images:
+#1, 2, 3, 4, 7, 8, 9, 10, 11, 20, 13, 15. Files: `png/c3-NN-1..3.png` (NN = post number).
+Slide 3 goes to the free community, except #7 (Shannon's story), which goes to the 1:1 session.
+Review sheets: `later-carousels-a.jpg` (#1, 2, 3, 4, 7, 8) and `later-carousels-b.jpg` (#9, 10, 11, 20, 13, 15).
+Before scheduling a second run, write new caption openers: followers saw the original captions in December.
