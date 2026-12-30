@@ -14,11 +14,9 @@ Until then, stop retyping. Paste this into Claude:
 Read it before you send. Claude drafts, you decide.
 
 ## 2. Wed Jan 20, 9:00 AM
-Image: 3 steps, 10 minutes (new). Poll: Claude / ChatGPT / Gemini or Copilot / A different one every time / I don't use any yet
+No image. Poll: Claude / ChatGPT / Gemini or Copilot / A different one every time / I don't use any yet
 **Which AI do you open first?**
-Vote below.
-
-Then close every other AI tab. Keep the one you voted for, and give it 1 real task this week.
+Vote for the one you use most. Then tell me in the comments: what's the 1 thing you use it for?
 
 ## 3. Sat Jan 23, 9:00 AM
 Image: watch 1 idea split.
