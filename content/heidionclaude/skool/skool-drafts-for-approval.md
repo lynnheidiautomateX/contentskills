@@ -20,9 +20,6 @@ Vote below.
 
 Then close every other AI tab. Keep the one you voted for, and give it 1 real task this week.
 
-A different one every time? Pick one today and stick with it for a week.
-Don't use any yet? Start with Claude's free plan and ask it to draft one email you've been putting off.
-
 ## 3. Sat Jan 23, 9:00 AM
 Image: watch 1 idea split.
 **Share 1 idea. Get a week of posts.**
