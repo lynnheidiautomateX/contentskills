@@ -65,14 +65,14 @@ def cta_community(theme):
  <div style="font:600 32px Lexend;letter-spacing:.16em;color:#A0466F">FREE COMMUNITY</div>
  <div class="s" style="font-size:56px;color:#38203E;margin-top:14px">heidionclaude.com/community</div>
  <div style="font:400 38px/1.4 Lexend;color:#5A5048;margin-top:20px">Post what you're stuck on. I answer there.</div></div>
-<div class="abs" style="left:72px;right:72px;top:1000px;font:500 38px Lexend;color:var(--ink)">On Instagram or Facebook? Comment <b style="color:var(--acc)">SUBTRACT</b> for the link.</div>""", "Join free ↓")
+<div class="abs" style="left:72px;right:72px;top:1000px;font:500 38px Lexend;color:var(--ink)">On Instagram or Facebook? Comment <b style="color:var(--acc)">SUBTRACT</b> for the link.</div>""", "Join free")
 
 def cta_1on1(theme):
     return g(theme, "3 / 3", head("Want it built <em>with you?</em>", top=150, size=110) + """
 <div class="abs card" style="left:72px;right:72px;top:560px;padding:50px 54px">
  <div style="font:600 32px Lexend;letter-spacing:.16em;color:#A0466F">1:1 WORKING SESSION</div>
  <div class="s" style="font-size:66px;color:#38203E;margin-top:14px">heidionclaude.com/1:1</div>
- <div style="font:400 38px/1.4 Lexend;color:#5A5048;margin-top:20px">We set up your first system together, on your business.</div></div>""", "Book a session ↓")
+ <div style="font:400 38px/1.4 Lexend;color:#5A5048;margin-top:20px">We set up your first system together, on your business.</div></div>""", "Book a session")
 
 if __name__ == "__main__":
     out = HERE / "html"; out.mkdir(exist_ok=True)
