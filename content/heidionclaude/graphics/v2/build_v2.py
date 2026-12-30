@@ -207,7 +207,7 @@ S[25] = g("rose", "Be honest", """
  """ + "".join(f'<div style="flex:1;height:100px;border-radius:18px 18px 0 0;background:{"#FBF8F2" if i==0 else "#D8CFC2"};padding:30px 18px;font:500 32px Lexend;color:#5A5048;white-space:nowrap;overflow:hidden">{t}</div>' for i,t in enumerate(("Claude","AI #2","AI #3","+16"))) + """</div>
 <div class="abs" style="left:0;right:0;top:270px;height:440px;background:#FBF8F2"></div>
 <div class="abs s" style="left:0;right:0;top:300px;text-align:center;font-size:360px;color:#A0466F;line-height:1">19</div>
-""" + head("tabs open. <em>Keep 1.</em>", bottom=190, size=120), "Your number? ↓")
+""" + head("tabs open. <em>Start in 1.</em>", bottom=190, size=120), "Your number? ↓")
 
 # 26 case study
 S[26] = g("paper", "Case study", """
