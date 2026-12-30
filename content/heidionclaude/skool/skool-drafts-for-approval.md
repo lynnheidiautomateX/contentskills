@@ -49,29 +49,5 @@ Open questions: who builds the landing page?
 Leave out client details you wouldn't share.
 
 
-## Reply template (draft, Wed Jan 20, 9:00 AM, not scheduled)
-Replace [WINNER] and move the winning template to the top after the Jan 14 poll.
-**You voted. Here's your reply template.**
-[WINNER] won the vote. Its template is first, and the other 4 are below it, so nobody leaves empty-handed.
-
-Copy one, fill in the brackets, and save it as a text shortcut or a file in your Claude Project. Then you never type it again.
-
-1. "How much does it cost?"
-Thanks for asking! [Offer] is [price] and includes [2 to 3 things]. Most people start with [entry option]. Want me to send the link or set up a quick call?
-
-2. Following up when they go quiet
-Hi [name], checking in on [what you sent]. No pressure either way. Should I keep this open for you, or close it out for now?
-
-3. Delays, refunds and complaints
-Hi [name], thank you for telling me, and I'm sorry about [what happened]. Here's what I'll do: [fix] by [date]. I'll update you [when].
-Check your refund policy before you promise anything.
-
-4. Booking and rescheduling
-No problem! Pick any time that works for you here: [link]. Once you've booked, I'll free up your [date] spot.
-
-5. Resending links and info
-Here it is again: [link]. To find it next time: [where it lives, like the welcome email].
-
-Want any of these in your voice? Paste one into Claude with: "Rewrite this in my voice. Here's how I write: [paste an example]. Keep it short."
-
-Which one are you saving first?
+## Reply templates (drafts, not scheduled)
+Day 1 Wed Jan 20 (4d78709e), Day 2 Thu Jan 21 (97989aee). Both use the price question as a stand-in winner. Every version is in reply-templates.md.
