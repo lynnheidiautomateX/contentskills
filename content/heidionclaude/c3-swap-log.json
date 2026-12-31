@@ -130,5 +130,9 @@
    "2027-01-19 09:00": "70952b05-31aa-4fca-bb1d-6dcd1ae67c46 1 idea. 9 hooks. Try it.",
    "2027-01-26 09:00": "366e08c4-0caa-46b9-a79a-e249cccb58aa Turn messy meeting notes into 3 clear lists"
   }
+ },
+ "review_fixes_2026-12-31": {
+  "jan21": "rerun #4 swapped for #20 (pushback prompt), FB 9482469 IG 9482547 TT 9482562",
+  "feb10": "first line now 'Ignore everything else I've posted. Do this 1 thing.' FB 7614635 IG 8710755 TT 7614641"
  }
 }
